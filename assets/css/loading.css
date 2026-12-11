@@ -1,0 +1,83 @@
+/* ==========================================================================
+   loading.css  -  Page එකක් load වෙද්දි පෙන්නන Loading Screen එක
+   Theme: RICE COOKER  (හැළි පියන සෙමින් නැළවෙනවා, හුමාලය නැගෙනවා,
+   "COOK" එළිය දිලිසෙනවා, අවසානයේ "WARM" එළිය කොළ පාට වෙනවා)
+   Markup: HTML pages වල <body> ඇතුළේ #mk-loader ; logic: loading.js
+   ========================================================================== */
+
+#mk-loader { display: none; }
+html.is-loading #mk-loader {
+  position: fixed; inset: 0; z-index: 99999;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at 50% 42%, #1c1508 0%, #0b0905 60%, #050403 100%);
+  color: #fff; font-family: "Raleway", Arial, sans-serif;
+  transition: opacity .8s ease, visibility .8s ease;
+}
+html.is-loading body { overflow: hidden; }
+html.is-loading #mk-loader.mk-hide { opacity: 0; visibility: hidden; }
+
+/* පිටිපස්සේ සැහැල්ලු රන්වන් එළියක් (බොල් නැහැ - සෙමින් හුස්ම ගන්නවා) */
+.mk-glow {
+  position: absolute; left: 50%; top: 46%; width: min(520px, 90vw); aspect-ratio: 1;
+  transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(232, 201, 122, .16), rgba(201, 162, 77, 0) 68%);
+  animation: mkBreathe 3.2s ease-in-out infinite;
+}
+@keyframes mkBreathe { 0%, 100% { opacity: .55; transform: translate(-50%, -50%) scale(.94); } 50% { opacity: 1; transform: translate(-50%, -50%) scale(1.06); } }
+
+.mk-stage { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 20px; }
+.mk-svg { width: clamp(200px, 46vw, 280px); height: auto; overflow: visible; filter: drop-shadow(0 18px 34px rgba(0, 0, 0, .55)); animation: mkFloat 3.2s ease-in-out infinite; }
+@keyframes mkFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+
+/* පියන: හුමාලය තද වෙද්දි පොඩ්ඩක් උඩට ඇවිත් නැළවෙනවා */
+.mk-lid { transform-box: fill-box; transform-origin: 50% 100%; animation: mkLid 1.8s ease-in-out infinite; }
+@keyframes mkLid {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  20% { transform: translateY(-4px) rotate(-1.6deg); }
+  40% { transform: translateY(-1px) rotate(.8deg); }
+  60% { transform: translateY(-5px) rotate(1.6deg); }
+  80% { transform: translateY(-1px) rotate(-.6deg); }
+}
+/* පියන උස් වෙද්දි ඇතුළෙන් එන උණුසුම් එළිය */
+.mk-gap { opacity: 0; animation: mkGap 1.8s ease-in-out infinite; }
+@keyframes mkGap { 0%, 100% { opacity: 0; } 20%, 60% { opacity: .95; } 40%, 80% { opacity: .15; } }
+
+/* හුමාලය */
+.mk-steam { fill: none; stroke: #fff; stroke-linecap: round; stroke-width: 3.2; opacity: 0; stroke-dasharray: 60; animation: mkSteam 2.6s ease-in-out infinite; }
+.mk-steam.s2 { animation-delay: .6s; }
+.mk-steam.s3 { animation-delay: 1.2s; }
+@keyframes mkSteam {
+  0%   { opacity: 0;   stroke-dashoffset: 60; transform: translateY(10px); }
+  35%  { opacity: .7; }
+  100% { opacity: 0;   stroke-dashoffset: 0;  transform: translateY(-16px); }
+}
+
+/* COOK / WARM එළි */
+.mk-lamp  { animation: mkLamp 1.4s ease-in-out infinite; filter: drop-shadow(0 0 5px #ffb02e); }
+@keyframes mkLamp { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+
+/* Loading අවසන්: COOK නිවෙනවා, WARM කොළ පාටින් දැල්වෙනවා, පියන ටික වෙලාවක් උඩට පනිනවා */
+#mk-loader.mk-done .mk-lamp  { animation: none; fill: #3d3a2c; filter: none; opacity: 1; }
+#mk-loader.mk-done .mk-lamp2 { fill: #7fd36b; filter: drop-shadow(0 0 6px #7fd36b); }
+#mk-loader.mk-done .mk-lid   { animation: mkPop .6s ease-out forwards; }
+#mk-loader.mk-done .mk-gap   { animation: none; opacity: 1; }
+@keyframes mkPop { 0% { transform: translateY(0); } 45% { transform: translateY(-10px) rotate(-3deg); } 100% { transform: translateY(-6px) rotate(-2deg); } }
+
+/* බත් window එක: progress එක අනුව පහළ ඉඳන් උඩට පිරෙනවා */
+.mk-rice { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--p, 0)); transition: transform .25s linear; }
+.mk-sheen { animation: mkSheen 1.6s ease-in-out infinite; }
+@keyframes mkSheen { 0%, 100% { opacity: .3; } 50% { opacity: .9; } }
+
+/* ---------- Brand text ---------- */
+.mk-brand { margin-top: 24px; font-weight: 700; letter-spacing: .38em; text-transform: uppercase; font-size: clamp(.95rem, 2.4vw, 1.2rem); color: #e8c97a; }
+.mk-brand small { display: block; margin-top: 8px; font-size: .78rem; letter-spacing: .5em; color: rgba(255, 255, 255, .75); }
+
+/* ---------- Progress bar + text ---------- */
+.mk-bar { width: 190px; height: 3px; margin: 20px auto 12px; background: rgba(255, 255, 255, .14); overflow: hidden; border-radius: 3px; }
+.mk-bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #97702a, #e8c97a, #fff); box-shadow: 0 0 10px rgba(232, 201, 122, .8); transition: width .2s linear; }
+.mk-status { font-size: .72rem; letter-spacing: .4em; text-transform: uppercase; color: rgba(255, 255, 255, .6); }
+
+@media (prefers-reduced-motion: reduce) {
+  .mk-glow, .mk-svg, .mk-lid, .mk-gap, .mk-steam, .mk-lamp, .mk-sheen { animation: none !important; }
+  .mk-steam { opacity: .35; }
+}

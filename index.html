@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mom's Kitchen Ella | Sri Lankan Home Cooking Class in Ella</title>
+  <meta name="description" content="Join Mom's Kitchen in Ella, Sri Lanka for a hands-on home cooking class. Cook authentic Sri Lankan rice and curry, learn family recipes and eat together.">
+  <meta name="theme-color" content="#0b0b0b">
+
+  <!-- ===================== Loading screen (css + js) ===================== -->
+  <link rel="stylesheet" href="./assets/css/loading.css">
+  <script src="./assets/js/loading.js"></script>
+
+  <!-- ===================== Google Fonts ===================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===================== Bootstrap Icons ===================== -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- ===================== Main stylesheet ===================== -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+
+  <!-- ===================================================================
+       LOADING SCREEN  (assets/css/loading.css + assets/js/loading.js)
+       =================================================================== -->
+  <div id="mk-loader" aria-hidden="true">
+    <div class="mk-glow"></div>
+    <div class="mk-stage">
+      <svg class="mk-svg" viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="mkBody" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6dbc0"/><stop offset=".38" stop-color="#fffaf0"/><stop offset="1" stop-color="#c8b994"/></linearGradient>
+          <linearGradient id="mkGoldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dc9a"/><stop offset="1" stop-color="#a8832f"/></linearGradient>
+        </defs>
+        <ellipse cx="120" cy="206" rx="84" ry="7" fill="#000" opacity=".5"/>
+        <!-- power cord -->
+        <path d="M198,176 C224,176 228,200 206,203" fill="none" stroke="#3a2f18" stroke-width="4" stroke-linecap="round"/>
+        <!-- side handles -->
+        <rect x="28" y="120" width="18" height="11" rx="5.5" fill="url(#mkGoldG)"/>
+        <rect x="194" y="120" width="18" height="11" rx="5.5" fill="url(#mkGoldG)"/>
+        <!-- body -->
+        <path d="M42,104 H198 V178 C198,190 190,198 178,198 H62 C50,198 42,190 42,178 Z" fill="url(#mkBody)" stroke="#c9a24d" stroke-width="2.5"/>
+        <path d="M42,152 H198 V178 C198,190 190,198 178,198 H62 C50,198 42,190 42,178 Z" fill="#1b1407"/>
+        <path d="M42,152 H198" stroke="#e8c97a" stroke-width="2.5"/>
+        <!-- rice window: progress ට අනුව බත් පිරෙනවා -->
+        <defs>
+          <clipPath id="mkWin"><rect x="92" y="111" width="56" height="34" rx="11"/></clipPath>
+          <pattern id="mkGrain" width="9" height="7" patternUnits="userSpaceOnUse"><ellipse cx="3" cy="2.5" rx="2.6" ry="1.2" fill="#e9dcc0" transform="rotate(-25 3 2.5)"/><ellipse cx="7.5" cy="5.5" rx="2.6" ry="1.2" fill="#e9dcc0" transform="rotate(20 7.5 5.5)"/></pattern>
+        </defs>
+        <rect x="88" y="107" width="64" height="42" rx="13" fill="url(#mkGoldG)"/>
+        <rect x="92" y="111" width="56" height="34" rx="11" fill="#241a0a"/>
+        <g clip-path="url(#mkWin)">
+          <g class="mk-rice"><rect x="92" y="111" width="56" height="34" fill="#fffaf0"/><rect x="92" y="111" width="56" height="34" fill="url(#mkGrain)"/><rect class="mk-sheen" x="92" y="111" width="56" height="3" fill="#fff" opacity=".8"/></g>
+        </g>
+        <path d="M99,116 C99,114 101,113 104,113" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="64" cy="128" r="3" fill="#c9a24d"/><circle cx="176" cy="128" r="3" fill="#c9a24d"/>
+        <!-- control panel -->
+        <circle class="mk-lamp" cx="82" cy="175" r="6" fill="#ffb02e"/>
+        <circle class="mk-lamp2" cx="106" cy="175" r="6" fill="#3d3a2c"/>
+        <rect x="146" y="167" width="34" height="16" rx="8" fill="url(#mkGoldG)"/>
+        <rect x="152" y="173" width="22" height="3" rx="1.5" fill="#fff" opacity=".55"/>
+        <!-- light peeking from the lid gap -->
+        <rect class="mk-gap" x="50" y="99" width="140" height="5" rx="2.5" fill="#ffd36b"/>
+        <!-- steam -->
+        <path class="mk-steam" d="M108,40 C99,30 117,24 108,12"/>
+        <path class="mk-steam s2" d="M121,38 C112,26 130,20 121,6"/>
+        <path class="mk-steam s3" d="M134,40 C125,30 143,24 134,12"/>
+        <!-- lid -->
+        <g class="mk-lid">
+          <path d="M44,104 C44,70 78,52 120,52 C162,52 196,70 196,104 Z" fill="url(#mkBody)" stroke="#c9a24d" stroke-width="2.5"/>
+          <path d="M62,92 C70,77 88,67 106,63" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+          <rect x="107" y="42" width="26" height="12" rx="5" fill="#2a2010" stroke="#e8c97a" stroke-width="2"/>
+        </g>
+      </svg>
+      <div class="mk-brand">Mom&rsquo;s Kitchen<small>Cooking Class</small></div>
+      <div class="mk-bar"><i id="mkBar"></i></div>
+      <div class="mk-status"><span id="mkWord">Washing rice</span> <span id="mkPct">0</span>%</div>
+    </div>
+  </div>
+
+
+  <!-- ===================================================================
+       NAVBAR  (මේක pages 6 ටම එකම විදිහට තියෙන්න ඕන - වෙනස් කළොත් හැම file එකකම කරන්න)
+       Phone එකේදී menu එක දකුණු පැත්තෙන් ලිස්සා එනවා
+       =================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+
+      <!-- Logo -->
+      <a href="./index.html" class="brand" aria-label="Mom's Kitchen - Home">
+        <span class="brand-name">Mom&rsquo;s Kitchen</span>
+        <span class="brand-sub">Cooking Class &middot; Ella</span>
+      </a>
+
+      <!-- Menu links + right side buttons (phone එකේදී right side menu එක වෙනවා) -->
+      <nav class="main-nav" id="mainNav" aria-label="Main menu">
+        <button class="drawer-close" id="navClose" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+        <span class="drawer-title">Mom&rsquo;s Kitchen</span>
+
+        <ul class="nav-links">
+          <li><a href="./index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./reviews.html">Reviews</a></li>
+          <li><a href="./explore-ella.html">Explore Ella</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#" data-link="instagram" class="icon-btn " data-name="Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" data-link="maps" class="icon-btn " data-name="Google Maps" aria-label="Google Maps"><i class="bi bi-geo-alt-fill"></i></a>
+          <a href="#" data-link="whatsapp" class="icon-btn " data-name="WhatsApp" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="./contact.html" class="btn btn-gold nav-book"><i class="bi bi-calendar-check"></i> Book a Class</a>
+        </div>
+      </nav>
+
+      <!-- Mobile menu button (phone එකේදී විතරයි පේන්නේ - දකුණු පැත්තේ) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <!-- Menu එක open වෙද්දි පිටිපස්සේ අඳුරු වෙන කොටස -->
+      <div class="nav-overlay" id="navOverlay"></div>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- ===================================================================
+       HOME 1 : HERO SECTION
+       Photos: assets/img/hero/hero-1.jpg ... hero-4.jpg  (photo + text එකට මාරු වෙනවා)
+       =================================================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img class="slide active" src="./assets/img/hero/hero-1.jpg" alt="" fetchpriority="high" decoding="async">
+      <img class="slide" src="./assets/img/hero/hero-2.jpg" alt="" decoding="async">
+      <img class="slide" src="./assets/img/hero/hero-3.jpg" alt="" decoding="async">
+      <img class="slide" src="./assets/img/hero/hero-4.jpg" alt="" decoding="async">
+    </div>
+    <div class="hero-overlay"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="hero-copy-slide active">
+          <span class="hero-badge"><i class="bi bi-house-heart"></i> Home Cooking in Ella</span>
+          <h1 class="hero-title">Cook, Taste &amp; Share <span class="accent">Sri Lanka&rsquo;s Home Flavours</span></h1>
+          <p class="hero-text">Step into a real Sri Lankan family kitchen in the hills of Ella. Cook, laugh and eat together around the table.</p>
+        </div>
+        <div class="hero-copy-slide">
+          <span class="hero-badge"><i class="bi bi-egg-fried"></i> Hands-On Experience</span>
+          <h2 class="hero-title">Learn Real <span class="accent">Rice &amp; Curry</span> From Scratch</h2>
+          <p class="hero-text">Grind the spices, stir the coconut milk and cook every dish yourself with friendly guidance.</p>
+        </div>
+        <div class="hero-copy-slide">
+          <span class="hero-badge"><i class="bi bi-flower1"></i> Fresh Spices &amp; Local Ingredients</span>
+          <h2 class="hero-title">The Flavours of Sri Lanka, <span class="accent">Made By Hand</span></h2>
+          <p class="hero-text">Quick kitchen tips and easy recipes you can recreate at home long after your trip.</p>
+        </div>
+        <div class="hero-copy-slide">
+          <span class="hero-badge"><i class="bi bi-fire"></i> Authentic Outdoor Kitchen</span>
+          <h2 class="hero-title">Cook Over <span class="accent">the Fire</span> in the Hills of Ella</h2>
+          <p class="hero-text">A relaxed, run-by-family experience that feels like cooking at a friend&rsquo;s house.</p>
+        </div>
+      </div>
+
+      <div class="hero-buttons hero-in" style="--d:.5s">
+        <a class="btn btn-gold" href="./contact.html"><i class="bi bi-calendar-check"></i> Book a Class</a>
+        <a class="btn btn-outline" href="./gallery.html"><i class="bi bi-images"></i> See Gallery</a>
+      </div>
+
+      <!-- වමේ: rating / reviews (TripAdvisor එකෙන් ගත්තා)   දකුණේ: social icons -->
+      <div class="hero-bottom hero-in" style="--d:.7s">
+        <div class="hero-trust">
+          <span><i class="bi bi-star-fill"></i><b>5.0</b> on TripAdvisor</span>
+          <span class="sep"></span>
+          <span><i class="bi bi-chat-heart"></i><b>118+</b> reviews</span>
+          <span class="sep"></span>
+          <span><i class="bi bi-trophy"></i><b>#5</b> of 107 Food &amp; Drink in Ella</span>
+        </div>
+        <div class="hero-social">
+          <a href="#" data-link="instagram" class="icon-btn " data-name="Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" data-link="maps" class="icon-btn " data-name="Google Maps" aria-label="Google Maps"><i class="bi bi-geo-alt-fill"></i></a>
+          <a href="#" data-link="whatsapp" class="icon-btn " data-name="WhatsApp" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" data-link="tripadvisor" class="icon-btn" data-name="TripAdvisor" aria-label="TripAdvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="14" r="4"/><circle cx="17" cy="14" r="4"/><circle cx="7" cy="14" r="1.4" fill="currentColor"/><circle cx="17" cy="14" r="1.4" fill="currentColor"/><path d="M1.5 10.5C4 8 7.5 6.8 12 6.8s8 1.2 10.5 3.7M12 6.8v3"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 1b : TICKER  (දුවන පටිය)
+       =================================================================== -->
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span><i class="bi bi-stars"></i>Rice &amp; Curry</span><span><i class="bi bi-stars"></i>Fresh Spices</span><span><i class="bi bi-stars"></i>Hands-On Cooking</span><span><i class="bi bi-stars"></i>Vegetarian &amp; Vegan</span><span><i class="bi bi-stars"></i>Outdoor Kitchen</span><span><i class="bi bi-stars"></i>Family Recipes</span><span><i class="bi bi-stars"></i>Sri Lankan Tea</span><span><i class="bi bi-stars"></i>Cook &amp; Eat Together</span></div></div>
+
+
+  <!-- ===================================================================
+       HOME 2 : INTRO SECTION  (about preview)   image: assets/img/about/story.jpg
+       =================================================================== -->
+  <section class="section section-light" id="intro">
+    <div class="container split">
+      <div class="split-image img-bg fade-up" style="--img: url('../img/about/story.jpg')"></div>
+      <div class="split-text fade-up">
+        <span class="eyebrow">Welcome to Mom&rsquo;s Kitchen</span>
+        <h2>A Real Home Kitchen in the Hills of Ella</h2>
+        <p>This is not a restaurant and not a show. It is a family-run outdoor kitchen where you roll up your sleeves, grind fresh spices, stir the coconut milk and learn how Sri Lankan food is really made at home.</p>
+        <ul class="check-list">
+          <li><i class="bi bi-check-circle-fill"></i> Hands-on cooking, no experience needed</li>
+          <li><i class="bi bi-check-circle-fill"></i> Fresh local ingredients and spices</li>
+          <li><i class="bi bi-check-circle-fill"></i> Sit down and enjoy everything you cooked</li>
+        </ul>
+        <a href="./about.html" class="btn btn-dark">Read Our Story</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 3 : HIGHLIGHTS SECTION  (why join us)
+       =================================================================== -->
+  <section class="section section-cream" id="highlights">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Why Join Us</span>
+        <h2>More Than Just a Cooking Class</h2>
+        <p>An unhurried, friendly experience that feels like cooking at a friend&rsquo;s home.</p>
+      </div>
+      <div class="card-grid">
+        <div class="feature-card fade-up">
+          <div class="feature-icon"><i class="bi bi-egg-fried"></i></div>
+          <h3>Hands-On Cooking</h3>
+          <p>You cook every dish yourself, with guidance at every step.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon"><i class="bi bi-flower1"></i></div>
+          <h3>Fresh &amp; Local</h3>
+          <p>Fresh vegetables, herbs and spices, the way they are used in local homes.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon"><i class="bi bi-book"></i></div>
+          <h3>Recipes to Take Home</h3>
+          <p>Quick kitchen tips and simple recipes so you can recreate the flavours.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon"><i class="bi bi-heart"></i></div>
+          <h3>Diet Friendly</h3>
+          <p>Vegetarian, vegan and allergy needs are welcome. Just let us know.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 4 : MENU SECTION  (what you will cook)
+       =================================================================== -->
+  <section class="section section-dark" id="menu">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">The Experience</span>
+        <h2>What You Will Cook</h2>
+        <p>A sample of a typical Sri Lankan rice and curry spread.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-item fade-up"><i class="bi bi-cup-hot"></i><div><h3>Dhal Curry</h3><p>Creamy red lentils with coconut milk and tempered spices.</p></div></div>
+        <div class="menu-item fade-up"><i class="bi bi-fire"></i><div><h3>Chicken / Fish Curry</h3><p>A fragrant curry built on freshly roasted curry powder.</p></div></div>
+        <div class="menu-item fade-up"><i class="bi bi-flower2"></i><div><h3>Vegetable Curries</h3><p>Seasonal local vegetables cooked in coconut milk.</p></div></div>
+        <div class="menu-item fade-up"><i class="bi bi-stars"></i><div><h3>Coconut Sambol</h3><p>Fresh grated coconut, chili and lime, ground by hand.</p></div></div>
+        <div class="menu-item fade-up"><i class="bi bi-basket"></i><div><h3>Mallum &amp; Sides</h3><p>Fresh leafy salads and crunchy accompaniments.</p></div></div>
+        <div class="menu-item fade-up"><i class="bi bi-cup-straw"></i><div><h3>Sri Lankan Tea</h3><p>Finish the meal with a cup of local tea.</p></div></div>
+      </div>
+      <p class="menu-note">The menu can change with the season and your dietary needs.</p>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 5 : STEPS SECTION  (how it works)
+       =================================================================== -->
+  <section class="section section-light" id="how-it-works">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">How It Works</span>
+        <h2>Three Easy Steps</h2>
+      </div>
+      <div class="steps">
+        <div class="step fade-up"><div class="step-number">1</div><h3>Send an Enquiry</h3><p>Fill in our short form with your date and number of guests.</p></div>
+        <div class="step fade-up"><div class="step-number">2</div><h3>Get Confirmation</h3><p>We reply on WhatsApp to confirm your time and any dietary needs.</p></div>
+        <div class="step fade-up"><div class="step-number">3</div><h3>Cook &amp; Eat Together</h3><p>Arrive, cook, and enjoy a delicious meal around the table.</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 6 : GALLERY PREVIEW SECTION   images: assets/img/gallery/photo-01.jpg ...
+       =================================================================== -->
+  <section class="section section-cream" id="gallery-preview">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Gallery</span>
+        <h2>Moments From Our Kitchen</h2>
+      </div>
+      <div class="preview-grid fade-up">
+        <a href="./gallery.html" class="preview-tile img-bg" style="--img: url(&quot;../img/gallery/photo-01.jpg&quot;)" aria-label="Gallery photo 1"></a><a href="./gallery.html" class="preview-tile img-bg" style="--img: url(&quot;../img/gallery/photo-02.jpg&quot;)" aria-label="Gallery photo 2"></a><a href="./gallery.html" class="preview-tile img-bg" style="--img: url(&quot;../img/gallery/photo-03.jpg&quot;)" aria-label="Gallery photo 3"></a><a href="./gallery.html" class="preview-tile img-bg" style="--img: url(&quot;../img/gallery/photo-04.jpg&quot;)" aria-label="Gallery photo 4"></a><a href="./gallery.html" class="preview-tile img-bg" style="--img: url(&quot;../img/gallery/photo-05.jpg&quot;)" aria-label="Gallery photo 5"></a><a href="./gallery.html" class="preview-tile img-bg" style="--img: url(&quot;../img/gallery/photo-06.jpg&quot;)" aria-label="Gallery photo 6"></a>
+      </div>
+      <div class="section-action"><a href="./gallery.html" class="btn btn-dark">View Full Gallery</a></div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 7 : REVIEWS CTA SECTION
+       =================================================================== -->
+  <section class="section section-dark reviews-cta" id="reviews-cta">
+    <div class="container fade-up">
+      <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+      <span class="eyebrow">Guest Reviews</span>
+      <h2>See What Our Guests Say</h2>
+      <p>Read honest reviews from travellers who have cooked with us, on Google and TripAdvisor.</p>
+      <div class="rating-pills">
+        <span><b>5.0</b> TripAdvisor</span>
+        <span><b>118+</b> reviews</span>
+        <span><b>#5</b> of 107 Food &amp; Drink in Ella</span>
+      </div>
+      <div class="hero-buttons">
+        <a href="./reviews.html" class="btn btn-gold"><i class="bi bi-google"></i> Google Reviews</a>
+        <a href="./reviews.html#tripadvisor" class="btn btn-outline">TripAdvisor Reviews</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 8 : EXPLORE ELLA TEASER SECTION   images: assets/img/explore/
+       =================================================================== -->
+  <section class="section section-light" id="explore-teaser">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Explore Ella</span>
+        <h2>Make a Day of It</h2>
+        <p>Ella is full of hikes, waterfalls and train rides. Here are a few favourites near our kitchen.</p>
+      </div>
+      <div class="teaser-row">
+        <a href="./explore-ella.html" class="teaser-card img-bg fade-up" style="--img: url('../img/explore/little-adams-peak.jpg')"><div><span class="tag">Hike</span><h3>Little Adam&rsquo;s Peak</h3><p>An easy climb with big views.</p></div></a>
+        <a href="./explore-ella.html" class="teaser-card img-bg fade-up" style="--img: url('../img/explore/nine-arch-bridge.jpg')"><div><span class="tag">Landmark</span><h3>Nine Arch Bridge</h3><p>Ella&rsquo;s most famous railway view.</p></div></a>
+        <a href="./explore-ella.html" class="teaser-card img-bg fade-up" style="--img: url('../img/explore/ravana-falls.jpg')"><div><span class="tag">Waterfall</span><h3>Ravana Falls</h3><p>A cool stop just outside town.</p></div></a>
+      </div>
+      <div class="section-action"><a href="./explore-ella.html" class="btn btn-dark">Explore More</a></div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================================
+       HOME 9 : FAQ SECTION
+       අලුත් ප්‍රශ්නයක් දාන්න: <details class="faq-item"> එකක් copy කරන්න
+       =================================================================== -->
+  <section class="section section-cream" id="faq">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="eyebrow">Good to Know</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item fade-up"><summary>Do I need any cooking experience?</summary><p>Not at all. The class is for everyone, from complete beginners to confident home cooks. We guide you through every step.</p></details>
+        <details class="faq-item fade-up"><summary>Can you cater for vegetarian, vegan or allergies?</summary><p>Yes. Choose your dietary requirement in the booking form or tell us in your message and we will adjust the menu.</p></details>
+        <details class="faq-item fade-up"><summary>How do I book a class?</summary><p>Fill in the short form on the Contact page. It opens WhatsApp with your details ready to send, and we reply to confirm your date and time.</p></details>
+        <details class="faq-item fade-up"><summary>Can I come with children or a group?</summary><p>Please mention the number of guests and any children in your enquiry so we can plan the class around you.</p></details>
+        <details class="faq-item fade-up"><summary>Where are you located?</summary><p>We are in Ella, Sri Lanka. Open the Location tab on the Contact page or tap the map icon at the top to see us on Google Maps.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CTA BAND  (Book now strip)
+       =================================================================== -->
+  <section class="cta-band">
+    <div class="container fade-up">
+      <h2>Ready to Cook With Us?</h2>
+      <p>Tell us when you will be in Ella and we will reply on WhatsApp to arrange your class.</p>
+      <a href="./contact.html" class="btn btn-dark"><i class="bi bi-calendar-check"></i> Book Your Class</a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <!-- Brand + social -->
+      <div class="footer-brand">
+        <a href="./index.html" class="brand">
+          <span class="brand-name">Mom&rsquo;s Kitchen</span>
+          <span class="brand-sub">Cooking Class &middot; Ella</span>
+        </a>
+        <p>Home-style Sri Lankan cooking classes in Ella, run by a mother and daughter. Hands-on, friendly and full of flavour.</p>
+        <div class="footer-social">
+          <a href="#" data-link="instagram" class="icon-btn " data-name="Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" data-link="maps" class="icon-btn " data-name="Google Maps" aria-label="Google Maps"><i class="bi bi-geo-alt-fill"></i></a>
+          <a href="#" data-link="whatsapp" class="icon-btn " data-name="WhatsApp" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" data-link="tripadvisor" class="icon-btn" data-name="TripAdvisor" aria-label="TripAdvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="14" r="4"/><circle cx="17" cy="14" r="4"/><circle cx="7" cy="14" r="1.4" fill="currentColor"/><circle cx="17" cy="14" r="1.4" fill="currentColor"/><path d="M1.5 10.5C4 8 7.5 6.8 12 6.8s8 1.2 10.5 3.7M12 6.8v3"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Pages -->
+      <div>
+        <h4>Pages</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./reviews.html">Reviews</a></li>
+          <li><a href="./explore-ella.html">Explore Ella</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Experiences -->
+      <div>
+        <h4>Cooking Experience</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html#menu">Rice &amp; Curry Class</a></li>
+          <li><a href="./index.html#menu">Vegetarian &amp; Vegan</a></li>
+          <li><a href="./contact.html">Couples &amp; Families</a></li>
+          <li><a href="./contact.html">Friends &amp; Groups</a></li>
+          <li><a href="./index.html#how-it-works">How It Works</a></li>
+          <li><a href="./index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4>Get in Touch</h4>
+        <ul class="footer-contact">
+          <li><i class="bi bi-person"></i><span>Iro</span></li>
+          <li><i class="bi bi-telephone-fill"></i><a href="tel:+94711190594">071 119 0594</a></li>
+          <li><i class="bi bi-instagram"></i><a href="#" data-link="instagram" data-text="instagramHandle">Instagram</a></li>
+          <li><i class="bi bi-geo-alt-fill"></i><a href="#" data-link="maps">Mom&rsquo;s Kitchen - Cooking Class</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; <span data-year>2026</span> Mom&rsquo;s Kitchen Cooking Class &middot; All Rights Reserved</span>
+        <span><i class="bi bi-code-slash"></i> Web Developer &middot; <a href="#" data-link="developer">kanishkawebstudio.pages.dev</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== JavaScript ===================== -->
+  <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/home.js" defer></script>
+</body>
+</html>
