@@ -1,8 +1,4 @@
-/* ==========================================================================
-   gallery.js  -  Gallery page (gallery.html) විතරට
-   --------------------------------------------------------------------------
-   LIGHTBOX - photo එක ක්ලික් කළාම ලොකුවට (← → keys වලිනුත් මාරු කරන්න පුලුවන්)
-   ========================================================================== */
+/* gallery.js */
 
 const galleryItems = Array.from(document.querySelectorAll(".gallery-item"));
 const lightbox = document.getElementById("lightbox");
@@ -13,7 +9,8 @@ let currentIndex = 0;
 function showPhoto(index) {
   currentIndex = (index + galleryItems.length) % galleryItems.length;
   const item = galleryItems[currentIndex];
-  lbImg.style.backgroundImage = "url('" + item.dataset.full + "')";
+  lbImg.src = item.dataset.full;
+  lbImg.alt = item.dataset.caption || "";
   lbCaption.textContent = item.dataset.caption || "";
 }
 

@@ -1,19 +1,11 @@
-/* ==========================================================================
-   home.js  -  Home page (index.html) විතරට
-   --------------------------------------------------------------------------
-   1. HERO SLIDER     - photos + text එකට මාරු වෙනවා (loading screen එක ගියාම පටන් ගන්නවා)
-   2. PARTICLES       - hero එකේ පාවෙන රන්වන් පුළිඟු
-   3. TICKER          - දුවන පටිය (items දෙගුණ කරනවා)
-   ========================================================================== */
+/* home.js */
 
 
-/* ---------- 1. HERO SLIDER ----------
-   අලුත් photo එකක් දාන්න: index.html එකේ <img class="slide"> එකක් සහ
-   <div class="hero-copy-slide"> එකක් එකතු කරන්න (photos ගණනට text ගණන සමාන වෙන්න ඕන). */
+/* 1. HERO SLIDER */
 (function () {
   const slides = document.querySelectorAll(".hero-bg .slide");
   const texts = document.querySelectorAll(".hero-copy-slide");
-  const SLIDE_TIME = 5500;       // milliseconds
+  const SLIDE_TIME = 5500;
   let current = 0;
 
   function nextSlide() {
@@ -25,7 +17,7 @@
     texts.forEach(function (t, i) { t.classList.toggle("active", i === current % texts.length); });
   }
 
-  // loading screen එක අවසන් වෙනකම් බලා ඉන්නවා
+
   const waitReady = setInterval(function () {
     if (document.body.classList.contains("page-ready")) {
       clearInterval(waitReady);
@@ -35,7 +27,7 @@
 })();
 
 
-/* ---------- 2. PARTICLES (රන්වන් පුළිඟු) ---------- */
+/* 2. PARTICLES */
 (function () {
   const canvas = document.getElementById("particles");
   if (!canvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -74,8 +66,42 @@
 })();
 
 
-/* ---------- 3. TICKER (දුවන පටිය) ---------- */
+/* 3. TICKER */
 (function () {
   const track = document.querySelector(".ticker-track");
-  if (track) track.innerHTML += track.innerHTML;   // අඛණ්ඩව දුවන්න items දෙගුණයක් කරනවා
+  if (track) track.innerHTML += track.innerHTML;
+})();
+
+
+/* 4. EXPERIENCE SLIDER */
+(function () {
+  const items = document.querySelectorAll("#expSlider .slider-item");
+  const dotsBox = document.getElementById("expDots");
+  if (!items.length || !dotsBox) return;
+  const tag = document.getElementById("expTag");
+  const title = document.getElementById("expTitle");
+  let current = 0, timer;
+
+  items.forEach(function (_, i) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("aria-label", "Photo " + (i + 1));
+    b.addEventListener("click", function () { show(i); restart(); });
+    dotsBox.appendChild(b);
+  });
+  const dots = dotsBox.querySelectorAll("button");
+
+  function show(i) {
+    items[current].classList.remove("active");
+    dots[current].classList.remove("active");
+    current = i;
+    items[i].classList.add("active");
+    dots[i].classList.add("active");
+    tag.textContent = items[i].dataset.tag;
+    title.textContent = items[i].dataset.title;
+  }
+  function restart() { clearInterval(timer); timer = setInterval(function () { show((current + 1) % items.length); }, 4500); }
+
+  show(0);
+  restart();
 })();
