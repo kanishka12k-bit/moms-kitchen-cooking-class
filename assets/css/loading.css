@@ -6,7 +6,7 @@ html.is-loading #mk-loader {
   display: flex; align-items: center; justify-content: center;
   background: radial-gradient(ellipse at 50% 42%, #1c1508 0%, #0b0905 60%, #050403 100%);
   color: #fff; font-family: "Raleway", Arial, sans-serif;
-  transition: opacity .8s ease, visibility .8s ease;
+  transition: opacity .25s ease, visibility .25s ease;
 }
 html { overflow-y: scroll; }
 html.is-loading body { height: 100vh; overflow: hidden; }
