@@ -4,11 +4,11 @@
   var html = document.documentElement;
   html.classList.add("js", "is-loading");
 
-  var MIN_TIME = 900;
-  var MAX_TIME = 7000;
+  var MIN_TIME = 250;
+  var MAX_TIME = 1500;
   var started = Date.now();
 
-  var pageLoaded = false, fontsLoaded = false;
+  var fontsLoaded = false;
 
 
   function waitFonts() {
@@ -24,7 +24,6 @@
   }
   waitFonts();
 
-  window.addEventListener("load", function () { pageLoaded = true; });
 
 
   var pct = 0, barEl, pctEl, wordEl, finished = false;
@@ -57,13 +56,13 @@
       setTimeout(function () {
         html.classList.remove("is-loading");
         if (loader) loader.parentNode && loader.parentNode.removeChild(loader);
-      }, 850);
-    }, 350);
+      }, 260);
+    }, 100);
   }
 
   function tick() {
     var elapsed = Date.now() - started;
-    var ready = pageLoaded && fontsLoaded && elapsed >= MIN_TIME;
+    var ready = fontsLoaded && elapsed >= MIN_TIME;
 
     if (ready || elapsed >= MAX_TIME) {
       pct += (100 - pct) * 0.25 + 0.6;
